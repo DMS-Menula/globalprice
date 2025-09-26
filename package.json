@@ -1,0 +1,27 @@
+{
+  "name": "globalprice",
+  "version": "1.0.0",
+  "description": "Smart pricing engine with live exchange rates, discount, tax and quantity support.",
+  "main": "src/index.js",
+  "scripts": {
+    "test": "node test/globalprice.test.js"
+  },
+  "keywords": [
+    "pricing",
+    "currency",
+    "global",
+    "smart-pricing",
+    "exchange-rates",
+    "discount",
+    "tax",
+    "ecommerce",
+    "auto pricing",
+    "auto"
+  ],
+  "author": "Menula De Silva",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "dotenv": "^16.0.3"
+  }
+}
